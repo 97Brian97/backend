@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tasks",
+  "info": {
+    "singularName": "task",
+    "pluralName": "tasks",
+    "displayName": "Task"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Titulo": {
+      "type": "string",
+      "required": true
+    },
+    "Estado": {
+      "type": "enumeration",
+      "required": true,
+      "default": "Pendiente",
+      "enum": [
+        "Pendiente",
+        "Completado",
+        "En Proceso"
+      ]
+    }
+  }
+}

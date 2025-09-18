@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "catalogos",
+  "info": {
+    "singularName": "catalogo",
+    "pluralName": "catalogos",
+    "displayName": "Catalogo"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "cartelera": {
+      "type": "media",
+      "multiple": true,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "fecha": {
+      "type": "string",
+      "required": true
+    },
+    "duracion": {
+      "type": "integer",
+      "required": true
+    },
+    "titulo": {
+      "type": "string",
+      "required": true
+    },
+    "descripcion": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

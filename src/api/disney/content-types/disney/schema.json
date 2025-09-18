@@ -1,0 +1,42 @@
+{
+  "kind": "singleType",
+  "collectionName": "disneys",
+  "info": {
+    "singularName": "disney",
+    "pluralName": "disneys",
+    "displayName": "Disney"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "notificaciones": {
+      "type": "integer",
+      "required": true
+    },
+    "profile": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "fila": {
+      "type": "boolean",
+      "required": true,
+      "default": true
+    }
+  }
+}
